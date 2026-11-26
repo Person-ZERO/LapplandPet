@@ -1,0 +1,116 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "LapplandPet/1.0.0": {
+        "dependencies": {
+          "LapplandPet.Core": "1.0.0",
+          "SkiaSharp": "4.157.0"
+        },
+        "runtime": {
+          "LapplandPet.dll": {}
+        }
+      },
+      "SkiaSharp/4.157.0": {
+        "dependencies": {
+          "SkiaSharp.NativeAssets.Win32": "4.157.0",
+          "SkiaSharp.NativeAssets.macOS": "4.157.0"
+        },
+        "runtime": {
+          "lib/net10.0/SkiaSharp.dll": {
+            "assemblyVersion": "4.157.0.0",
+            "fileVersion": "4.157.0.0"
+          }
+        }
+      },
+      "SkiaSharp.NativeAssets.macOS/4.157.0": {
+        "runtimeTargets": {
+          "runtimes/osx/native/libSkiaSharp.dylib": {
+            "rid": "osx",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "SkiaSharp.NativeAssets.Win32/4.157.0": {
+        "runtimeTargets": {
+          "runtimes/win-arm64/native/libSkiaSharp.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-arm64/native/libSkiaSharp.pdb": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/libSkiaSharp.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/libSkiaSharp.pdb": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/libSkiaSharp.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/libSkiaSharp.pdb": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "LapplandPet.Core/1.0.0": {
+        "runtime": {
+          "LapplandPet.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LapplandPet/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SkiaSharp/4.157.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-C0PYSs8z0OGihExuIPaCEJnoEmDwiVRTFmDI2TZ44rWr2u7UiQX4rZyEwfVSHEiV5Zn/FYh1WbcO9uMPRxAsbw==",
+      "path": "skiasharp/4.157.0",
+      "hashPath": "skiasharp.4.157.0.nupkg.sha512"
+    },
+    "SkiaSharp.NativeAssets.macOS/4.157.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-s44YB0BMAEudDf/AdcJLCcN6AXxhpKto0ZnJjats1TwNC+SD4mI2FhotDft58M593Ocea1ra6ad5slfJBhxfvg==",
+      "path": "skiasharp.nativeassets.macos/4.157.0",
+      "hashPath": "skiasharp.nativeassets.macos.4.157.0.nupkg.sha512"
+    },
+    "SkiaSharp.NativeAssets.Win32/4.157.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-tP54cTnPqGrzf2pBcyupMZWdIUjV34ELdKuh3/c329kRQF4UCVLZvilQZrDMqPJ9P/+AUJC8kDRMBgT/jBvYug==",
+      "path": "skiasharp.nativeassets.win32/4.157.0",
+      "hashPath": "skiasharp.nativeassets.win32.4.157.0.nupkg.sha512"
+    },
+    "LapplandPet.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

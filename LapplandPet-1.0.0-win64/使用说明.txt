@@ -1,0 +1,45 @@
+拉普兰德桌宠 1.0.0 
+========================================
+
+这个压缩包不需要装 .NET SDK、不需要 node、不需要编译。
+解压到任意目录（路径别带奇怪的符号），然后：
+
+【A. 只想让桌宠在桌面上跑】
+  1) 双击「只启动桌宠.cmd」
+  2) 第一次运行会弹出「接入 AI 语音」窗口，粘贴三项后点「测试连接」→「保存」
+       · DeepSeek API Key ：platform.deepseek.com → API keys，形如 sk-…
+       · Breeze API Key   ：breezeblue 控制台里的 Key（请求头 xi-api-key）
+       · Voice ID         ：形如 voc_…（默认已填中文音色 voc_nj7tes6ad88b，不改也行）
+  3) 右键桌宠 → 设置面板，可以调大小、透明度、气泡、音效、角色配音、语音队列
+
+  如果提示缺 .NET 10 桌面运行时：双击「安装到DSH.cmd」会自动问你要不要下载安装（约 60MB），
+  也可以手动装：https://aka.ms/dotnet/10.0/windowsdesktop-runtime-win-x64.exe
+
+【B. 还装了 DSH，想让它跟着 DSH 一起启动】
+  1) 双击「安装到DSH.cmd」，按提示粘贴三项（留空=保留原值）
+  2) 完全退出 DSH 再打开，桌宠会随 DSH 自动拉起，并读取 DSH 的会话状态
+  3) 卸载：powershell -ExecutionPolicy Bypass -File scripts\uninstall-plugin.ps1
+
+【密钥存在哪】
+  %APPDATA%\LapplandPet\secrets.json   —— 只在本机，不进源码、不写日志
+  也可以随时在桌宠里改：右键 → 设置 →「AI 接入」右侧「配置」，保存即生效
+
+【不填密钥会怎样】
+  桌宠照常动、照常点，但不会现编台词、不会说话（本地台词兜底）。
+  想让它开口：设置面板里「角色配音 → 开关」要打开。
+
+【出问题看日志】
+  %TEMP%\lappland-pet.log
+  搜 ai / tts / char voice：ai line=已出词，tts ok=已合成，401/402/404=密钥/余额/音色问题
+
+【版权与免责声明】
+  本项目为《明日方舟》非官方同人作品，与鹰角网络无隶属或合作关系。
+  相关角色形象、游戏语音及其他游戏素材的版权归鹰角网络及相关权利人所有；
+  如权利人认为内容不当，请联系删除。
+
+    · 骨骼/图集  dist\Assets\spine        —— 仅用于非商业同人演示，请勿提取、再分发或商用
+    · 音效/语音  dist\Assets\sfx、voice   —— 请勿作为素材包再分发，请勿商用
+    · 音色资源由「荒芜拉普兰德」AI 音色克隆生成（默认音色 voc_nj7tes6ad88b），
+      非官方配音、非角色原声，相关权利归鹰角网络及相关权利人所有
+
+  代码实现与设计思路参考 B 站 UP 主「冯氏羊肉馆」与「音動P」，特此致谢。

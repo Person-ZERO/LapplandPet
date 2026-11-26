@@ -1,0 +1,4 @@
+# dsh-lappland-pet — 作为一行插入 desktop profile 的配置树
+- insert:
+    - id: dsh-lappland-pet
+      name: dsh-lappland-pet

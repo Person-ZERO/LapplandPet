@@ -1,0 +1,32 @@
+{
+  "name": "dsh-lappland-pet",
+  "version": "1.0.0",
+  "description": "拉普兰德桌宠（DSH 插件）：DSH 启动时拉起桌面宠物并写入会话/余额状态，供桌宠的表情与语音队列联动",
+  "type": "module",
+  "main": "lib/index.js",
+  "author": "Person-ZERO",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Person-ZERO/LapplandPet.git"
+  },
+  "homepage": "https://github.com/Person-ZERO/LapplandPet#readme",
+  "bugs": {
+    "url": "https://github.com/Person-ZERO/LapplandPet/issues"
+  },
+  "license": "MIT",
+  "licenseScope": "MIT 仅覆盖代码（bridge/、scripts/、*.cmd）；dist/Assets/ 下的美术、骨骼、音频素材不在该授权范围内（详见根目录 LICENSE）。",
+  "disclaimer": {
+    "statement": "本项目为《明日方舟》非官方同人作品，与鹰角网络无隶属或合作关系。相关角色形象、游戏语音及其他游戏素材的版权归鹰角网络及相关权利人所有；如权利人认为内容不当，请联系删除。",
+    "assets": {
+      "spine": "dist/Assets/spine/ 下的骨骼、图集与贴图取自《明日方舟》角色素材，仅用于非商业同人演示；请勿单独提取、再分发或用于商业用途。",
+      "wav": "dist/Assets/sfx/ 下的点击音效与 dist/Assets/voice/ 下的角色语音仅用于非商业同人演示；请勿作为素材包再分发或用于商业用途。",
+      "voice": "音色资源（dist/Assets/voice/*.wav，默认音色 voc_nj7tes6ad88b）由「荒芜拉普兰德」的 AI 音色克隆生成，非官方配音、非角色原声；音色及其生成内容的相关权利归鹰角网络及相关权利人所有，仅在非商业同人范围内使用。"
+    },
+    "credits": "代码实现与设计思路参考 B 站 UP 主「冯氏羊肉馆」与「音動P」，在此致谢。"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
